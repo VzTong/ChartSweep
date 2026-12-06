@@ -28,3 +28,5 @@ coverage
 
 # OS
 Thumbs.db
+
+.venv
