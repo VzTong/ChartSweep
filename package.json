@@ -1,0 +1,29 @@
+{
+  "name": "chartsweep",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.23.0",
+      "onFail": "download"
+    },
+    "runtime": {
+      "name": "node",
+      "version": ">=22"
+    }
+  },
+  "scripts": {
+    "dev": "pnpm --filter @chartsweep/web dev",
+    "build": "pnpm --filter @chartsweep/web build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test -- --run",
+    "ci": "pnpm lint && pnpm typecheck && pnpm test && pnpm build"
+  }
+}
